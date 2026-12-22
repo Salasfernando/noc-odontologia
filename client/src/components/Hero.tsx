@@ -62,16 +62,17 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Image Placeholder */}
+          {/* Logo da clínica */}
           <div className="hidden md:block relative">
             <div className="bg-gradient-to-br from-accent to-yellow-400 rounded-2xl p-1 shadow-2xl">
-              <div className="bg-white rounded-xl h-96 flex items-center justify-center text-gray-400">
-                <div className="text-center">
-                  <svg className="w-24 h-24 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                  </svg>
-                  <p>Foto da equipe e estrutura</p>
-                </div>
+              <div className="bg-[#000066] rounded-xl h-96 overflow-hidden flex items-center justify-center">
+                <img
+                  src="/logo.jpg"
+                  alt="NOC Odontologia"
+                  width={384}
+                  height={384}
+                  className="h-full w-auto object-contain"
+                />
               </div>
             </div>
             <div className="absolute -bottom-6 -right-4 bg-accent text-accent-foreground p-4 rounded-xl shadow-lg max-w-xs">

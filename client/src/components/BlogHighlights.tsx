@@ -16,7 +16,7 @@ export default function BlogHighlights() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {blogPosts.map((post) => (
             <article key={post.slug} className="bg-card border border-border rounded-xl p-6">
-              <p className="text-xs font-semibold text-accent uppercase tracking-wide mb-2">{post.readingTime}</p>
+              <p className="text-xs font-semibold text-accent uppercase tracking-wide mb-2">{post.updatedAt}</p>
               <h3 className="font-bold text-foreground mb-2">{post.title}</h3>
               <p className="text-sm text-muted-foreground mb-4">{post.excerpt}</p>
               <Link href={`/blog/${post.slug}`}>

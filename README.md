@@ -30,6 +30,10 @@
 
 ## 📸 Prévia
 
+**Página inicial**
+
+![Página inicial do site](docs/inicio.png)
+
 **Página de tratamento**
 
 ![Página do tratamento Implantes Dentários](docs/tratamentos.png)
